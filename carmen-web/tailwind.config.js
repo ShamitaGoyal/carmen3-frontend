@@ -41,7 +41,8 @@ export default {
         card: 'var(--shadow-card)',
       },
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
+        sans: ['"Instrument Sans"', 'sans-serif'],
+        body: ['"Instrument Sans"', 'sans-serif'],
         mono: ['"IBM Plex Mono"', 'monospace'],
       },
     },

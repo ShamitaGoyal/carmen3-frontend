@@ -25,15 +25,15 @@
 }
 
 .h-page-title {
-  font-weight: 800;
+  font-weight: 700;
   font-size: 21px;
   letter-spacing: -0.6px;
   color: var(--ink);
 }
 
 .h-greeting {
-  font-weight: 800;
-  font-size: 32px;
+  font-weight: 700;
+  font-size: 3rem;
   letter-spacing: -1px;
   color: var(--ink);
 }
@@ -41,12 +41,13 @@
 .h-body-muted {
   font-size: 15px;
   letter-spacing: -0.15px;
-  color: var(--ink-muted);
+  color: var(--ink);
 }
 
 .h-card-title {
   font-weight: 700;
-  font-size: 18px;
+  /* font-size: 18px; */
+  font-size: 1.5rem;
   letter-spacing: -0.5px;
   color: var(--ink);
 }
@@ -54,7 +55,7 @@
 .h-card-desc {
   font-size: 14px;
   letter-spacing: -0.1px;
-  color: var(--ink-muted);
+  color: var(--ink);
 }
 
 .h-caption {

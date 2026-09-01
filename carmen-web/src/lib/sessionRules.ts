@@ -40,6 +40,19 @@ export function sectionOrder(): SectionKey[] {
   return ORDER
 }
 
+/** Item-level progress for a section (0–100). Session-level progress still uses completedCount. */
+export function sectionProgress(session: Session, key: SectionKey): { completed: number; total: number; percent: number } {
+  const section = session.Sections[key]
+  const list = section.list ?? []
+  if (sectionComplete(session, key)) {
+    const total = Math.max(list.length, 1)
+    return { completed: total, total, percent: 100 }
+  }
+  if (list.length === 0) return { completed: 0, total: 0, percent: 0 }
+  const completed = list.filter((s) => s.Status === 'completed' || s.Status === 'skipped').length
+  return { completed, total: list.length, percent: Math.floor((100 * completed) / list.length) }
+}
+
 /** First not-done item in a section's list, falling back to index 0. */
 export function firstNotDoneItem(session: Session, key: SectionKey) {
   const list = session.Sections[key].list ?? []

@@ -40,16 +40,16 @@ export default function Welcome() {
 
       <div className="relative flex flex-col items-center gap-6 max-w-md">
         <RobotAvatar size={88} />
-        <p className="h-eyebrow">GOOD TO SEE YOU</p>
-        <h1 className="h-headline">
+        {/* <p className="text-ink text-sm font-medium">GOOD TO SEE YOU</p> */}
+        <h1 className="text-5xl font-bold">
           Welcome, <span className="text-teal-deep">{userName}</span>!
         </h1>
-        <p className="h-subhead">Are you ready to begin training today?</p>
+        <p className="text-xl font-medium">Are you ready to begin training today?</p>
 
         <button
           onClick={() => navigate('/home')}
           className={
-            'h-button mt-2 inline-flex items-center gap-2.5 rounded-pill bg-ink text-canvas px-8 h-14 ' +
+            'text-base font-medium mt-2 inline-flex items-center gap-2.5 rounded-pill bg-ink text-canvas px-8 h-14 ' +
             'transition-transform motion-safe:hover:-translate-y-0.5 motion-reduce:hover:translate-y-0'
           }
         >
