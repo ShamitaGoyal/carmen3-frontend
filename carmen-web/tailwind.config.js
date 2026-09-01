@@ -1,0 +1,50 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  darkMode: 'media',
+  theme: {
+    extend: {
+      colors: {
+        canvas: 'var(--canvas)',
+        ink: 'var(--ink)',
+        'ink-muted': 'var(--ink-muted)',
+        hairline: 'var(--hairline)',
+        'hairline-soft': 'var(--hairline-soft)',
+        'accent-blue': 'var(--accent-blue)',
+        'teal-deep': 'var(--teal-deep)',
+        'teal-mid': 'var(--teal-mid)',
+        sage: 'var(--sage)',
+        'sage-line': 'var(--sage-line)',
+        amber: 'var(--amber)',
+        'amber-soft': 'var(--amber-soft)',
+        'amber-ink': 'var(--amber-ink)',
+        success: 'var(--success)',
+        'success-soft': 'var(--success-soft)',
+        'success-line': 'var(--success-line)',
+        'locked-bg': 'var(--locked-bg)',
+        'locked-line': 'var(--locked-line)',
+        'locked-ink': 'var(--locked-ink)',
+        danger: 'var(--danger)',
+        'danger-soft': 'var(--danger-soft)',
+        'danger-line': 'var(--danger-line)',
+      },
+      borderRadius: {
+        xs: 'var(--r-xs)',
+        sm: 'var(--r-sm)',
+        md: 'var(--r-md)',
+        lg: 'var(--r-lg)',
+        xl: 'var(--r-xl)',
+        xxl: 'var(--r-xxl)',
+        pill: 'var(--r-pill)',
+      },
+      boxShadow: {
+        card: 'var(--shadow-card)',
+      },
+      fontFamily: {
+        body: ['Inter', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'monospace'],
+      },
+    },
+  },
+  plugins: [],
+}
