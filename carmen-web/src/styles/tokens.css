@@ -1,0 +1,89 @@
+:root {
+  /* surfaces / text */
+  --canvas: #FFFFFF;
+  --ink: #0B0B0B;
+  --ink-muted: #767676;
+  --hairline: #EAEAEA;
+  --hairline-soft: #F1F1F1;
+  --accent-blue: #0099FF; /* links / focus rings / selection ONLY — never a fill */
+
+  /* brand */
+  --teal-deep: #1F4B47;
+  --teal-mid: #3A6B63;
+  --sage: #E7F0EA;
+  --sage-line: #CFE0D5;
+
+  /* status: attention / "start here" */
+  --amber: #E2894F;
+  --amber-soft: #FBE7D6;
+  --amber-ink: #A85A26;
+
+  /* status: success / done */
+  --success: #4C8F68;
+  --success-soft: #E1EFE4;
+  --success-line: #C7E1CE;
+
+  /* status: locked / unavailable */
+  --locked-bg: #F5F4F1;
+  --locked-line: #E4E1D9;
+  --locked-ink: #948B7C;
+
+  /* status: danger */
+  --danger: #C4453A;
+  --danger-soft: #FBE4E1;
+  --danger-line: #F0C3BC;
+
+  /* radius */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 15px;
+  --r-xl: 20px;
+  --r-xxl: 30px;
+  --r-pill: 100px;
+  --r-full: 9999px;
+
+  /* elevation */
+  --shadow-card: 0 1px 2px rgba(11, 11, 11, .04), 0 8px 24px rgba(11, 11, 11, .05);
+
+  /* app-wide text scale multiplier, driven by userConfigStore.textSizeScale */
+  --carmen-text-scale: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #101312;
+    --ink: #F3F3F1;
+    --ink-muted: #9A9A93;
+    --hairline: #23261F;
+    --hairline-soft: #1B1E19;
+
+    --sage: #1B2620;
+    --sage-line: #2B3A31;
+
+    --amber-soft: #3A2717;
+    --amber-ink: #F0A876;
+
+    --success-soft: #16281D;
+    --success-line: #234A32;
+
+    --locked-bg: #1A1A17;
+    --locked-line: #2B2A24;
+    --locked-ink: #8A8377;
+
+    --danger-soft: #3A1D19;
+    --danger-line: #5C2A22;
+
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .35);
+  }
+}
+
+html {
+  /* base font size scales with the user's accessibility text-size setting */
+  font-size: calc(16px * var(--carmen-text-scale, 1));
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+}

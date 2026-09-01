@@ -1,0 +1,78 @@
+/* Section 1.3 type scale. Applied on top of Tailwind's font-body default. */
+
+.h-eyebrow {
+  font-family: theme('fontFamily.mono');
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  font-weight: 500;
+}
+
+.h-headline {
+  font-weight: 800;
+  font-size: 44px;
+  letter-spacing: -1.8px;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.h-subhead {
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: -0.4px;
+  color: var(--ink-muted);
+}
+
+.h-page-title {
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -0.6px;
+  color: var(--ink);
+}
+
+.h-greeting {
+  font-weight: 800;
+  font-size: 32px;
+  letter-spacing: -1px;
+  color: var(--ink);
+}
+
+.h-body-muted {
+  font-size: 15px;
+  letter-spacing: -0.15px;
+  color: var(--ink-muted);
+}
+
+.h-card-title {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.5px;
+  color: var(--ink);
+}
+
+.h-card-desc {
+  font-size: 14px;
+  letter-spacing: -0.1px;
+  color: var(--ink-muted);
+}
+
+.h-caption {
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: -0.13px;
+  color: var(--ink-muted);
+}
+
+.h-footer-link {
+  font-weight: 600;
+  font-size: 15.5px;
+  letter-spacing: -0.15px;
+}
+
+.h-button {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: -0.1px;
+  text-transform: uppercase;
+}
